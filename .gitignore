@@ -1,0 +1,24 @@
+# Personal writing: keep private, never commit
+years/
+*.local.md
+
+# Secrets and environment
+.env
+.env.*
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor files
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+
+# Temporary files
+*.tmp
+*.bak
+*.log
